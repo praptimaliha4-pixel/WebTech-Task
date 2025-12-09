@@ -1,0 +1,21 @@
+/* Sticky Header */
+header {
+    position: sticky;
+    top: 0;
+    background-color: rgb(255, 255, 74);
+    color: black;
+    padding: 15px;
+    border-bottom: 3px skyblue;
+}
+
+header nav a {
+    color: black;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+main {
+    margin-top: 20px;  
+    padding: 15px;
+}
+

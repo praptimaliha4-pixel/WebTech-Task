@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Registration Form</title>
+    <style>
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Smart Registration Form</h2>
+<label for="userType">Select User Type:</label>
+ <select id="userType" onchange="toggleFields()">
+<option value="">--Select--</option>
+    <option value="Student">Student</option>
+ <option value="Teacher">Teacher</option>
+ </select>
+    <div id="rollField" style="display: none;">
+           <label for="rollNumber">Roll Number:</label>
+        <input type="text" id="rollNumber" placeholder="Enter Roll Number">
+      </div>
+<div id="deptField" style="display: none;">
+  <label for="department">Department:</label>
+    <input type="text" id="department" placeholder="Enter Department">
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

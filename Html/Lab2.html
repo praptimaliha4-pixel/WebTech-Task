@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="University Admin">
+    <meta name="description" content="Online admission form for new university students">
+    <meta name="keywords" content="university, admission, application, student enrollment">
+    <title>University Admission Form</title>
+    <style>
+        body {
+            font-family: 'Verdana', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: lightyellow;
+            color: darkslategray;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px lightgray;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkgreen;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: gray;
+            margin-bottom: 30px;
+            font-size: 0.95em;
+        }
+
+        fieldset {
+            border: 2px solid lightseagreen;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            background-color: mintcream;
+        }
+
+        legend {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: teal;
+            padding: 0 10px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: darkslategray;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        input[type="file"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid lightgray;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-family: 'Verdana', sans-serif;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 8px;
+            margin-top: 10px;
+        }
+
+        .radio-group,
+        .checkbox-group {
+            margin-top: 8px;
+            margin-left: 5px;
+        }
+
+        .radio-group label,
+        .checkbox-group label {
+            display: inline-block;
+            font-weight: normal;
+            margin-right: 20px;
+            margin-top: 8px;
+        }
+
+        .button-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 12px 30px;
+            margin: 0 10px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1em;
+            cursor: pointer;
+            font-family: 'Verdana', sans-serif;
+        }
+
+        button[type="submit"] {
+            background-color: forestgreen;
+            color: white;
+        }
+
+        button[type="submit"]:hover {
+            background-color: darkgreen;
+        }
+
+        button[type="reset"] {
+            background-color: coral;
+            color: white;
+        }
+
+        button[type="reset"]:hover {
+            background-color: orangered;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>University Admission Form 2025</h1>
+        <p class="subtitle">Please fill out the form <span class="required"></span></p>
+
+        <form>
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name <span class="required"></span></label>
+                <input type="text" id="fullname" name="fullname" maxlength="50" required>
+
+                <label for="dob">Date of Birth <span class="required"></span></label>
+                <input type="date" id="dob" name="dob" required>
+
+                <label>Gender <span class="required"></span></label>
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="gender" value="male" required> Male
+                    </label>
+                    <label>
+                        <input type="radio" name="gender" value="female"> Female
+                    </label>
+                </div>
+
+                <label for="email">Email Address <span class="required"></span></label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone Number <span class="required"></span></label>
+                <input type="text" id="phone" name="phone" maxlength="15" required>
+
+                <label for="address">Permanent Address <span class="required"></span></label>
+                <textarea id="address" name="address" rows="3" required></textarea>
+            </fieldset>
+            <fieldset>
+                <legend>Academic Information</legend>
+
+                <label for="schoolname">Previous School/College Name <span class="required"></span></label>
+                <input type="text" id="schoolname" name="schoolname" maxlength="100" required>
+
+                <label for="passingyear">Passing Year <span class="required"></span></label>
+                <input type="text" id="passingyear" name="passingyear" maxlength="4" required>
+
+                <label for="grade">Grade Obtained <span class="required"></span></label>
+                <input type="text" id="grade" name="grade" maxlength="10" required>
+
+                <label for="department">Preferred Department <span class="required"></span></label>
+                <select id="department" name="department" required>
+                    <option value="">-- Select Department --</option>
+                    <option value="cse">Computer Science & Engineering</option>
+                    <option value="eee">Electrical & Electronics Engineering</option>
+                    <option value="business">Business Administration</option>
+                </select>
+
+                <label>Areas of Interest (Select all that apply)</label>
+                <div class="checkbox-group">
+                    <label>
+                        <input type="checkbox" name="interests" value="programming"> Programming
+                    </label>
+                    <label>
+                        <input type="checkbox" name="interests" value="travelling"> Research
+                    </label>
+                    <label>
+                        <input type="checkbox" name="interests" value="sports"> Sports
+                    </label>
+                    <label>
+                        <input type="checkbox" name="interests" value="arts"> Arts & Culture
+                    </label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Document Upload</legend>
+
+                <label for="photo">Recent Passport Size Photo <span class="required"></span></label>
+                <input type="file" id="photo" name="photo" accept="image/*" required>
+
+                <label for="transcript">Academic Transcript (PDF) <span class="required"></span></label>
+                <input type="file" id="transcript" name="transcript" accept=".pdf" required>
+
+                <label for="certificate">Previous Degree Certificate</label>
+                <input type="file" id="certificate" name="certificate" accept=".pdf">
+            </fieldset>
+            <div class="button-container">
+                <button type="submit">Submit Application</button>
+                <button type="reset">Reset Form</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

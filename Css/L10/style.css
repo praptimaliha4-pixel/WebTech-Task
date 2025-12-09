@@ -1,0 +1,39 @@
+body {
+    position: relative;
+    height: 400px;
+}
+
+
+.box {
+    position: absolute;  
+    width: 160px;
+    height: 100px;
+    color: white;
+    font-weight: bold;
+    display: -moz-box;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: start;
+}
+
+.green {
+    background-color: green;
+    top: 50px;
+    left: 50px;
+    z-index: 1; 
+}
+
+.blue {
+    background-color: blue;
+    top: 100px;
+    left: 100px;
+    z-index: 2;  
+}
+.red {
+    background-color: red;
+    top: 150px;
+    left: 150px;
+    z-index: 3;  
+}

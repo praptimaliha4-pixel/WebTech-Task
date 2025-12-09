@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="themeToggle">Switch Theme</button>
+<h2 id="greeting"></h2>
+    <nav>
+ <button onclick="showSection('about')">About</button>
+     <button onclick="showSection('projects')">Projects</button>
+       <button onclick="showSection('contact')">Contact</button>
+</nav>
+  <section id="about">
+    <h3>About Me</h3>
+        <p>Hello! I am a  developer.</p>
+    </section>
+    <section id="projects" style="display:none;">
+        <h3>Projects</h3>
+        <ul>
+            <li>Project 1: Portfolio Website</li>
+   <li>Project 2: To-Do App</li>
+        </ul>
+    </section>
+    <section id="contact" style="display:none;">
+<h3>Contact Me</h3>
+    <form id="contactForm" onsubmit="return validateForm()">
+    <label for="name">Name:</label>
+ <input type="text" id="name" placeholder="Enter your name">
+        <span id="nameError" class="error"></span>
+     <label for="email">Email:</label>
+ <input type="text" id="email" placeholder="Enter your email">
+    <span id="emailError" class="error"></span>
+
+    <label for="message">Message:</label>
+<textarea id="message" placeholder="Write your message"></textarea>
+              <span id="messageError" class="error"></span>
+         <button type="submit">Send</button>
+    </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
